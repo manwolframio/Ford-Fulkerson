@@ -1,7 +1,7 @@
 # Algoritmo de Ford-Fulkerson  
 En este repositorio se proporciona una impementación del algoritmo de [Ford-Fulkerson](https://www.cs.yale.edu/homes/lans/readings/routing/ford-max_flow-1956.pdf) para Matlab, originalmente en version 2022b.
 
-El algoritmo en si calcula para un dirafo dado el flujo máximo que se puede establecer entre dos de sus nodos `s` y `t` (source y target) en base a considerar el peso o valor de las aristas del mismo como su capacidad.
+El algoritmo en si calcula para un digrafo dado el flujo máximo que se puede establecer entre dos de sus nodos `s` y `t` (source y target) en base a considerar el peso o valor de las aristas del mismo como su capacidad.
 
 Lo que propone el algoritmo es dividir la red en cortes (S y \S) tal que siendo G = (V,E) y los conjuntos S y \S cumplan que S unión \S = V y S insterseccion \S sea el conjunto vacío y cada uno contenga a uno de los dos nodos involucrados, el flujo máximo entre dichos nodos es equivalente al minimo de la capacidad de dichos cortes.
 
